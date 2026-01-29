@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+            width: 300px;
+            border-radius: 20px;
+            background-color: #f87575;
+            transition: 0.5 all;
+          
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            border-top-right-radius: 20px;
+            border-top-left-radius: 20px;
+            object-fit: cover;
+             
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            transition: all 0.5s;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-title {
+                    /* x  y  h  */
+            margin: 0 0 10px;
+            font-size: 1.5rem;
+            color: aqua;
+        }
+
+        .card-text {
+            font-size: 0.9rem;
+            color: blue;
+            line-height: 1.5;
+        }
+    </style>
+  
+</head>
+<body>
+   <div class="card">
+    <img class="card-img" src="img/wp4718020-aesthetics-anime-wallpapers.jpg" alt="">
+    <div class="card-content">
+        <h3 class="card-title">Card</h3>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, molestiae!</p>
+
+    </div>
+   </div>
+</html>
